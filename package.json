@@ -29,7 +29,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
     "ical.js": "^2.2.1",
-    "marked": "^18.2.1",
+    "marked": "^18.3.0",
     "rehype-external-links": "^3.0.0",
     "tailwindcss": "^4.3.5",
     "yaml": "^2.9.1"
